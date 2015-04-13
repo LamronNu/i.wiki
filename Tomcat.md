@@ -61,7 +61,7 @@ http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/plugin-info.html
      - проверить в  каталоге webapps/ должны быть проекты: host-manager, manager.
      - в  каталоге ../conf в файле tomcat-users.xml раскомментарить role и user и добавить роль manager-gui:
   <user username="tomcat" password="tomcat" roles="tomcat,manager-gui"/>
-      **P.S.** Если нет проектов host-manager, manager, то скачать и подложить в нужную директорию.
+     - **P.S.** Если нет проектов host-manager, manager, то скачать и подложить в нужную директорию.
 
 2. После локального запуска Tomcat (bin/sartup.bat) перейти по ссылке:
 http://localhost:8080/manager/html/
@@ -70,7 +70,6 @@ http://localhost:8080/manager/html/
    - в разделе WAR file to deploy выбираем war-ик (директория: ..//target/wf-dniprorada.war) и нажимаем Deploy
    - окне Applications добавится диретория /wf-dniprorada переходим по ней и мы в активити
    
-==========================================================================
 **Ссылка для дополнительной информации:**
 http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
 
