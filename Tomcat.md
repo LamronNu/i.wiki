@@ -17,3 +17,20 @@
 
 2. Проект собираем командой tomcat7:run 
 3. Переходим по урлу http://localhost:8080/wf-dniprorada/
+
+**Configuring Tomcat With Eclipse**
+
+1. Создадим проект в eclipse для более удобной работы с сервером Tomcat:
+ - **File->new-> Other->Server->Server**
+ - выбираем **Apache ->** свою версию **tomcat->** указываем директорию установленного локально **tomcat и jre-> Finish**
+
+2. Настройки:
+ - **Window-ShowView-Server-Server**
+ - Правой кнопкой - **Properties - Generel-SwitchLocation-Applay-ok**
+ - Двойной щелчок по серверу и в открывшемся окне выберем:
+    - Use Tomcat Installation
+    - Deploy path - путь к папке webapp
+ - в разделе **Server Options** отмечаем три первых галочки
+ - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="test"**
+
+
