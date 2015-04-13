@@ -33,4 +33,10 @@
  - в разделе **Server Options** отмечаем три первых галочки
  - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="test"**
 
+3. Запуск Tomcata:
+ - Правой кнопкой - Start
+ - Переходим по ссылке http://localhost:8080/manager/html и деплоим варник проекта
+
+Для того чтобы заново варник после изменений каких то задеплоить, тушитиь сервер не обязательно, просто в manager нажимаем Undeploy и заново Deploy
+
 
