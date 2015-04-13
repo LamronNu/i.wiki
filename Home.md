@@ -17,7 +17,7 @@
 * [GitHub - Задачи (Issie Milestones)](https://github.com/e-government-ua/i/milestones)
 
 **Планы стратегические:**
-* Выбор целей (сервисов - продуктов) - https://www.google.com/moderator/#16/e=217a71
-* Выбор средств (инструментов разработки) - https://www.google.com/moderator/#16/e=21ddf1
-* Предметные области, переводимые в eGov - https://docs.google.com/spreadsheets/d/1WFME-ghs_jE4xaa9ICHapACTp5WZOnBxe6-Y9apPjNU/edit#gid=0
-* Список гос-услуг и органов - https://docs.google.com/spreadsheets/d/1x_GUgkZuM66sOpjzTc12EdHv9y68RXzpv47-0wkprvc/edit#gid=0
+* [Выбор целей (сервисов - продуктов)](https://www.google.com/moderator/#16/e=217a71)
+* [Выбор средств (инструментов разработки)](https://www.google.com/moderator/#16/e=21ddf1)
+* [Предметные области, переводимые в eGov](https://docs.google.com/spreadsheets/d/1WFME-ghs_jE4xaa9ICHapACTp5WZOnBxe6-Y9apPjNU/edit#gid=0)
+* [Список гос-услуг и органов](https://docs.google.com/spreadsheets/d/1x_GUgkZuM66sOpjzTc12EdHv9y68RXzpv47-0wkprvc/edit#gid=0)
