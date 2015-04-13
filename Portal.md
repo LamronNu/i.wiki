@@ -77,13 +77,14 @@ https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-
 
 * копируем папку dist на сервер и запускаем приложение с помощью pm2
 
-  команды под линукс 
-    - USER_HOST=[username]@[host-address]
-    - DATE=`date +%m.%d.%Y.%H-%M` 
-    - DIST='~/web/portal-dniprorada-'$DATE 
-    - rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ $USER_HOST:$DIST
-    - SSH_COMMAND='pm2 stop portal-dniprorada; pm2 delete portal-dniprorada; cd '$DIST'; npm install; pm2 start process.json; pm2 info portal-dniprorada'
-    - ssh $USER_HOST $SSH_COMMAND
+команды под линукс :
+
+	USER_HOST=[username]@[host-address] 
+        DATE=`date +%m.%d.%Y.%H-%M`
+        DIST='~/web/portal-dniprorada-'$DATE 
+       rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ $USER_HOST:$DIST
+      SSH_COMMAND='pm2 stop portal-dniprorada; pm2 delete portal-dniprorada; cd '$DIST'; npm install; pm2 start process.json; pm2 info portal-dniprorada'
+      ssh $USER_HOST $SSH_COMMAND
 
 vironment-on-an-ubuntu-vps
 (команды https://github.com/Unitech/PM2/blob/master/ADVANCED_README.md )
@@ -94,10 +95,13 @@ vironment-on-an-ubuntu-vps
 
 * копируем папку dist на сервер и запускаем приложение с помощью pm2
 
-   команды под линукс
-   - USER_HOST=[username]@[host-address]
-   - DATE=`date +%m.%d.%Y.%H-%M` 
-   - DIST='~/web/portal-dniprorada-'$DATE 
-   - rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ USER_HOST:$DIST 
-    - SSH_COMMAND='pm2 stop portal-dniprorada; pm2 delete portal-dniprorada; cd '$DIST'; npm install; pm2 start process.json; pm2 info portal-dniprorada'
-    - ssh $USER_HOST $SSH_COMMAND
+
+команды под линукс :
+
+	USER_HOST=[username]@[host-address] 
+        DATE=`date +%m.%d.%Y.%H-%M` 
+        DIST='~/web/portal-dniprorada-'$DATE 
+        rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ USER_HOST:$DIST 
+        SSH_COMMAND='pm2 stop portal-dniprorada; pm2 delete portal-dniprorada; cd '$DIST'; npm install; pm2 start process.json; pm2 info portal-dniprorada'
+        ssh $USER_HOST $SSH_COMMAND
+
