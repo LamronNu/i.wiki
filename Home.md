@@ -8,17 +8,16 @@
 
 
 **Общение:**
-* Форум - https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine
-* Slack - https://e-government-ua.slack.com 
-* Главный сайт - http://www.ict.org.ua/
+* [Форум](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine)
+* [Slack](https://e-government-ua.slack.com)
 
 **Разработка:**
-* Jenkins - http://dniprorada.egov.dp.ua:9000/ 
-* GitHub - https://github.com/e-government-ua/i
-* GitHub - Issie Milestones - https://github.com/e-government-ua/i/milestones
+* [Jenkins - Сборщик (CI)](http://dniprorada.egov.dp.ua:9000/)
+* [GitHub - Репозиторий (GIT)](https://github.com/e-government-ua/i)
+* [GitHub - Задачи (Issie Milestones)](https://github.com/e-government-ua/i/milestones)
 
 **Планы стратегические:**
-* выбор целей (сервисов - продуктов) - https://www.google.com/moderator/#16/e=217a71
-* выбор средств (инструментов разработки) - https://www.google.com/moderator/#16/e=21ddf1
+* Выбор целей (сервисов - продуктов) - https://www.google.com/moderator/#16/e=217a71
+* Выбор средств (инструментов разработки) - https://www.google.com/moderator/#16/e=21ddf1
 * Предметные области, переводимые в eGov - https://docs.google.com/spreadsheets/d/1WFME-ghs_jE4xaa9ICHapACTp5WZOnBxe6-Y9apPjNU/edit#gid=0
-* Список державних послуг та органів - https://docs.google.com/spreadsheets/d/1x_GUgkZuM66sOpjzTc12EdHv9y68RXzpv47-0wkprvc/edit#gid=0
+* Список гос-услуг и органов - https://docs.google.com/spreadsheets/d/1x_GUgkZuM66sOpjzTc12EdHv9y68RXzpv47-0wkprvc/edit#gid=0
