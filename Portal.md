@@ -1,11 +1,11 @@
 **How to set up development:**
 
-_--pre installations:_ install https://nodejs.org/:
+_pre installations:_ install https://nodejs.org/:
 
 1. перейти по ссылке https://nodejs.org/ 
 2. скачать в любую директорию и установить
 
-_--proxy_configs:_
+_proxy_configs:_
 
 1.Открыть cmd:
 
