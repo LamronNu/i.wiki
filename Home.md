@@ -6,7 +6,7 @@
 
 **Общение:**
 * Форум - https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine
-* Slak - https://e-government-ua.slack.com Главный сайт - http://www.ict.org.ua/
+* Slack - https://e-government-ua.slack.com Главный сайт - http://www.ict.org.ua/
 
 **Разработка:**
 * Jenkins - http://dniprorada.egov.dp.ua:9000/ GitHub - https://github.com/e-government-ua/i
