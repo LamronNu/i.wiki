@@ -18,6 +18,8 @@
 2. Проект собираем командой tomcat7:run 
 3. Переходим по урлу http://localhost:8080/wf-dniprorada/
 
+***
+
 **Configuring Tomcat With Eclipse**
 
 1. Создадим проект в eclipse для более удобной работы с сервером Tomcat:
@@ -39,4 +41,37 @@
 
 Для того чтобы заново варник после изменений каких то задеплоить, тушитиь сервер не обязательно, просто в manager нажимаем Undeploy и заново Deploy
 
+***
 
+**Tomcat Web Application Manager**
+
+**Вариант № 1:**
+
+Использовать maven и встроенный tomcat,а именно команду:
+
+http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/plugin-info.html
+
+команда tomcat7:run
+
+**Вариант № 2:**
+
+Для быстрого старта wf-dniprorada можно использовать Tomcat Web Application Manager:
+
+1. После установки tomcat :
+     - проверить в  каталоге webapps/ должны быть проекты: host-manager, manager.
+     - в  каталоге ../conf в файле tomcat-users.xml раскомментарить role и user и добавить роль manager-gui:
+  <user username="tomcat" password="tomcat" roles="tomcat,manager-gui"/>
+      **P.S.** Если нет проектов host-manager, manager, то скачать и подложить в нужную директорию.
+
+2. После локального запуска Tomcat (bin/sartup.bat) перейти по ссылке:
+http://localhost:8080/manager/html/
+
+3. Откроется окно, в нем нужно задеплоить  wf-dniprorada.war:
+   - в разделе WAR file to deploy выбираем war-ик (директория: ..//target/wf-dniprorada.war) и нажимаем Deploy
+   - окне Applications добавится диретория /wf-dniprorada переходим по ней и мы в активити
+   
+==========================================================================
+**Ссылка для дополнительной информации:**
+http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
+
+**P.S.**  в версии apache-tomcat-7.0.59-windows-x64 уже встроенный manager
