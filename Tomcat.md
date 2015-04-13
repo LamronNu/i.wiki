@@ -58,10 +58,10 @@ http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/plugin-info.html
 Для быстрого старта wf-dniprorada можно использовать Tomcat Web Application Manager:
 
 1. После установки tomcat :
-     - проверить в  каталоге webapps/ должны быть проекты: host-manager, manager.
-     - в  каталоге ../conf в файле tomcat-users.xml раскомментарить role и user и добавить роль manager-gui:
+   - проверить в  каталоге webapps/ должны быть проекты: host-manager, manager.
+   - в  каталоге ../conf в файле tomcat-users.xml раскомментарить role и user и добавить роль manager-gui:
   <user username="tomcat" password="tomcat" roles="tomcat,manager-gui"/>
-     - **P.S.** Если нет проектов host-manager, manager, то скачать и подложить в нужную директорию.
+   - **P.S.** Если нет проектов host-manager, manager, то скачать и подложить в нужную директорию.
 
 2. После локального запуска Tomcat (bin/sartup.bat) перейти по ссылке:
 http://localhost:8080/manager/html/
