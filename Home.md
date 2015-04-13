@@ -1,9 +1,9 @@
 Строим Электронное Правительство Украины!
 
 **Главное:**
-* Как стать участником - Зарегистрироваться на [http://www.ict.org.ua](http://www.ict.org.ua)
-* [Как начать работать!](https://github.com/e-government-ua/i/wiki/%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83)
-* [Как стать боссом?](https://github.com/e-government-ua/i/wiki/%D0%9A%D1%82%D0%BE-%D1%85%D0%BE%D1%87%D0%B5%D1%82-%D1%81%D1%82%D0%B0%D1%82%D1%8C-%D0%B1%D0%BE%D1%81%D1%81%D0%BE%D0%BC%3F)
+* [Как стать участником? Зарегистрироваться!](http://www.ict.org.ua)
+* [Как начать работать? Выбрать команду!](https://github.com/e-government-ua/i/wiki/%D0%9A%D0%B0%D0%BA-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%83)
+* [Как стать боссом? Принять решение!](https://github.com/e-government-ua/i/wiki/%D0%9A%D1%82%D0%BE-%D1%85%D0%BE%D1%87%D0%B5%D1%82-%D1%81%D1%82%D0%B0%D1%82%D1%8C-%D0%B1%D0%BE%D1%81%D1%81%D0%BE%D0%BC%3F)
 
 
 
