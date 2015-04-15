@@ -6,13 +6,13 @@
 
 **"Витягуемо" код з репозиторія** 
 
-mkdir -p ~/project/e-government-php
+mkdir -p ~/project/e-government-ua
 
-cd project/e-government-php
+cd project/e-government-ua
 
-git clone https://github.com/e-government-ua/portal-php.git .
+git clone https://github.com/e-government-ua/i.git .
 
-git branch test
+git checkout test
 
 **встановлюємо composer та встановлюємо залежності**
 
@@ -33,7 +33,7 @@ sudo nano e-gov-php.local
 server {
 
         listen   80;
-        root /home/san4o/project/e-government-php/public_html;
+        root /home/USER_NAME/project/e-government-ua/portal-php/public_html;
         server_name e-gov-php.local;
         index       index.php;
 
