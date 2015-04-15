@@ -18,7 +18,7 @@ git checkout test
 
 [composer](https://www.google.com.ua/search?client=ubuntu&channel=fs&q=ubuntu+install+composer&ie=utf-8&oe=utf-8&gfe_rd=cr&ei=BrQuVePpIaOt8wf-i4CICA#channel=fs&q=ubuntu+install+composer)
 
-cd application/
+cd portal-php/application/
 
 composer.phar update
 
