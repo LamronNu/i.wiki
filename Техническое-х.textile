@@ -1,0 +1,23 @@
+***
+# DB:
+* `type: postgresql`
+* `address: e-government.cxnok6pwn5a0.eu-west-1.rds.amazonaws.com`
+* `port: 5432`
+* `production db name: egovr`
+* `test db name: egovr_p`
+
+***
+# Poligon:
+*FrontEnd*
+* *portal-js*
+* `address: 52.17.126.64`
+* `port: 443`
+* *portal-php*
+* `address: 52.17.126.64`
+* `port: 5588`
+
+*BackEnd*
+* *tomcat*
+* `address: 52.17.126.64`
+* `port: 8080`
+
