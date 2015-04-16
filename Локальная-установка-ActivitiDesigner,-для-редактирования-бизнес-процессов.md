@@ -35,3 +35,61 @@
  Если ничего не отобразится, значит плагин уже установлен. Чтобы это проверить установите пункт Hide items that are already install.
 
 ![](http://i.imgur.com/uxB6DP2.png)
+
+* Настройте Java в разделе Installed JREs
+
+![](http://i.imgur.com/IGfQPFS.png)
+
+* Настройте Maven в разделе Installations, указав путь к директории с Maven
+
+![](http://i.imgur.com/mt1Ipn7.png)
+
+* Установите кодировку UTF-8
+
+![](http://i.imgur.com/Bluye2f.png)
+
+## Загрузка проекта с GitHub
+
+* Перейдите File - Import - Git
+
+![](http://i.imgur.com/k0c1rYi.png)
+
+Выберите URI
+
+![](http://i.imgur.com/KAYvKJK.png)
+
+Введите URI проекта с вашими учетными данными от github.
+
+![](http://i.imgur.com/8l2aDKh.png)
+
+Выберите нужную ветку.
+
+![](http://i.imgur.com/JBJEpll.png)
+
+Укажите директорию, в которой будет проект (если нужно). 
+Установите пункт Clone Submodules. 
+
+![](http://i.imgur.com/Yt41U7L.png)
+
+Когда перейдете в окно Select a wizard to use for importing projects, нажмите кнопку Cancel.
+
+![](http://i.imgur.com/r1w31de.png)
+
+Перейдите File - Import - Maven и выберите Existing Maven Projects.
+
+![](http://i.imgur.com/7YbzMnu.png)
+
+Выберите директорию с загруженным проектом.
+
+![](http://i.imgur.com/jX9Qx9d.png)
+
+Когда проект добавится в workspace, пересоберите его при помощи команды clean install.
+
+![](http://i.imgur.com/Yjrkih7.png)
+
+После того как собрался war файл, его нужно подложить в директорию ..\tomcat\webapps.
+Для запуска томката необходимо завести пользователя с доступом к управлению развертыванием приложений на сервере. Отредактируйте файл ..\tomcat\conf\tomcat-users.xml.
+
+![](http://i.imgur.com/UAWP5kM.png)
+
+Запустите файл, ..\tomcat\bin\startup.bat, после чего перейдите в браузере по адресу http://localhost:8080 , где откроется стартовая страница tomcat.
