@@ -8,13 +8,15 @@
 
 
 **Общение:**
-* [Форум](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine)
-* [Slack](https://e-government-ua.slack.com)
+* [Форум - GoogleGroups](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine)
+* [Чат - Slack](https://e-government-ua.slack.com)
 
 **Разработка:**
-* [Jenkins - Сборщик (CI)](http://dniprorada.egov.dp.ua:9000/)
-* [GitHub - Репозиторий (GIT)](https://github.com/e-government-ua/i)
-* [GitHub - Задачи (Issie Milestones)](https://github.com/e-government-ua/i/milestones)
+* [{Наши Сервера ](https://github.com/e-government-ua/i/wiki/Техн)
+* [Репозиторий (GIT) - GitHub](https://github.com/e-government-ua/i)
+* [Задачи (Issue Milestones) - GitHub](https://github.com/e-government-ua/i/milestones)
+* [Сборщик (CI) - Jenkins](http://dniprorada.egov.dp.ua:9000/)
+
 
 **Планы стратегические:**
 * [Выбор целей (сервисов - продуктов)](https://www.google.com/moderator/#16/e=217a71)
