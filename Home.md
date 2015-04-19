@@ -12,7 +12,7 @@
 * [Чат - Slack](https://e-government-ua.slack.com)
 
 **Разработка:**
-* [Наши Сервера ](https://github.com/e-government-ua/i/wiki/Техн)
+* [Наши Сервера ](https://github.com/e-government-ua/i/wiki/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5-%D1%85%D0%BE%D0%B7%D1%8F%D0%B9%D1%81%D1%82%D0%B2%D0%BE)
 * [Репозиторий (GIT) - GitHub](https://github.com/e-government-ua/i)
 * [Задачи (Issue Milestones) - GitHub](https://github.com/e-government-ua/i/milestones)
 * [Сборщик (CI) - Jenkins](http://dniprorada.egov.dp.ua:9000/)
