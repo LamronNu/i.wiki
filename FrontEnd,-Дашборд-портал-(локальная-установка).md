@@ -43,11 +43,17 @@ user_name - логин, password - пароль
 - перейти в директорию cd dashboard-js/server/config
 - переименовать файл local.env.sample.js в local.env.js
 - открыть файл и поменять настройки в зависимости от ваших локальных настроек, например:
+  * ACTIVITI_PROT:'http',
+  * ACTIVITI_HOST:'localhost',	
   * ACTIVITI_PORT: 9090 or 8080 (порт в зависимости от того где поднят tomcat)
   * ACTIVITI_REST: 'wf-dniprorada/service',
+  * ACTIVITI_AUTH_BASIC:'Basic YWN0aXZpdGktbWFzdGVyOlVqaHRKbkV2ZiE='
+  * ACTIVITI_SESSION_IDLE:'3000', 
+  * ACTIVITI_SESSION_TIMEOUT:'3000',
+  * ACTIVITI_SESSION_INTERVAL:'1000',
   * #!!!!!!!  local.env.js is in gitignore, DO NOT ADD it repo
 
-6.Запустить tomcat или команду maven
+6.Запустить tomcat или команду maven (mvn tomcat7:run)
 
 7.По завершению перейти в директорию dashboard-js, ввести команду:
 grunt serve (ctrl+c to stop)
