@@ -1,5 +1,7 @@
 ## Что такое активити? 
-Вэбинар с демонстрацией создания простейших моделей (на англ) - https://www.youtube.com/watch?v=0PV_8Lew3vg
+Вэбинар с демонстрацией создания простейших моделей (на англ) - 
+* https://www.youtube.com/watch?v=0PV_8Lew3vg - презентация активити
+* https://www.youtube.com/watch?v=Hc9gZp7HNT0 - пример  установки, настройки и запуска
 
 ## Настройка Eclipse для ОС Windows + установка плагина activiti
 
