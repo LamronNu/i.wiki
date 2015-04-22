@@ -1,4 +1,7 @@
-## Настройка Eclipse для ОС Windows
+## Что такое активити? 
+Вэбинар с демонстрацией создания простейших моделей (на англ) - https://www.youtube.com/watch?v=0PV_8Lew3vg
+
+## Настройка Eclipse для ОС Windows + установка плагина activiti
 
 * Загрузите с https://eclipse.org/downloads/packages/release/juno/sr2  на локальный диск архив с Eclipse, в зависимости от разрядности ОС.
 
