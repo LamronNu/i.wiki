@@ -1,4 +1,4 @@
-Описание работы Сервиса BankID для аутентификации клиента и получение информации о нем [v.1.00 (18.03.2015)](https://drive.google.com/file/d/0BydenhvN5xzeVEZwS3BKTXM0MnM/view?usp=sharing)
+Описание работы Сервиса BankID для аутентификации клиента и получение информации о нем [v.1.04 (24.04.2015)](https://drive.google.com/file/d/0B25HjS4OnHuPSmZqTURCQjRaUG8/view?usp=sharing)
 
 **BankID - test**
 
