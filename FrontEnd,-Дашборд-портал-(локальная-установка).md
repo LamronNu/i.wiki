@@ -31,8 +31,8 @@ user_name - логин, password - пароль
 
 - Выкачиваем проект: git clone https://github.com/e-government-ua/i.git
 - переходим в директорию cd dashboard-js
-- устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
-- находим файл .bowerrc и добавляем две строки:
+- (Если необходимо) устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
+- (Если необходимо) находим файл .bowerrc и добавляем две строки:
  * "proxy": "http://user_name:password@proxy.pbank.com.ua:8080",
  * "https-proxy": "http://user_name:password@proxy.pbank.com.ua:8080"
 - в этой же директории открываем cmd (ctrl+o) и вводим  команды:
@@ -41,8 +41,10 @@ user_name - логин, password - пароль
     
 5.configurations in dev mode:
 - перейти в директорию cd dashboard-js/server/config
-- переименовать файл local.env.sample.js в local.env.js
-- открыть файл и поменять настройки в зависимости от ваших локальных настроек, например:
+- переименовать файл local.env.sample.js в local.env.js. Внимание! Не добавляйте local.env.js в git.
+
+local.env.js настроен по умолчанию настроен на работу с удаленным сервером. В случае необходимости работы с локальным сервером используете следующие параметры:
+
   * ACTIVITI_PROT:'http',
   * ACTIVITI_HOST:'localhost',	
   * ACTIVITI_PORT: 9090 or 8080 (порт в зависимости от того где поднят tomcat)
@@ -53,25 +55,12 @@ user_name - логин, password - пароль
   * ACTIVITI_SESSION_INTERVAL:'1000',
   * #!!!!!!!  local.env.js is in gitignore, DO NOT ADD it repo
 
-
-FYI: локальные настройки для dashboard-js, файл server/config/local.env.js, для работы с ОБЩИМ тестовым сервером(чтоб не инсталлировать еще себе локально бэкэнд сервер):
-    ACTIVITI_PROT: 'https',
-    ACTIVITI_HOST: '52.17.126.64',
-    ACTIVITI_PORT: 8080,
-    ACTIVITI_REST: 'wf-dniprorada/service',
-    ACTIVITI_AUTH_BASIC: 'Basic YWN0aXZpdGktbWFzdGVyOlVqaHRKbkV2ZiE='
-
-
-
-6.Запустить tomcat или команду maven (mvn tomcat7:run)
+6.(Только для работы с локальным сервером) Запустить tomcat или команду maven (mvn tomcat7:run)
 
 7.По завершению перейти в директорию dashboard-js, ввести команду:
 grunt serve (ctrl+c to stop)
 
-8.Если необходимо отключить проверку самподписных сертификатов, то запускаем с флагом 
-NODE_TLS_REJECT_UNAUTHORIZED="0", то есть так: NODE_TLS_REJECT_UNAUTHORIZED="0" grunt serve
-
-9.Для дебага серверной части запускаем: grunt serve:debug, ждем когда в браузере откроется окно с остановленным выполнением кода на первой строке приложения
+8.Для дебага серверной части запускаем: grunt serve:debug, ждем когда в браузере откроется окно с остановленным выполнением кода на первой строке приложения
 Дашбоард ЗАПУЩЕН!!!
 
 ***
