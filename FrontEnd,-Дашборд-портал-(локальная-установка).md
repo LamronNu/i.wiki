@@ -53,6 +53,16 @@ user_name - логин, password - пароль
   * ACTIVITI_SESSION_INTERVAL:'1000',
   * #!!!!!!!  local.env.js is in gitignore, DO NOT ADD it repo
 
+
+FYI: локальные настройки для dashboard-js, файл server/config/local.env.js, для работы с ОБЩИМ тестовым сервером(чтоб не инсталлировать еще себе локально бэкэнд сервер):
+    ACTIVITI_PROT: 'https',
+    ACTIVITI_HOST: '52.17.126.64',
+    ACTIVITI_PORT: 8080,
+    ACTIVITI_REST: 'wf-dniprorada/service',
+    ACTIVITI_AUTH_BASIC: 'Basic YWN0aXZpdGktbWFzdGVyOlVqaHRKbkV2ZiE='
+
+
+
 6.Запустить tomcat или команду maven (mvn tomcat7:run)
 
 7.По завершению перейти в директорию dashboard-js, ввести команду:
