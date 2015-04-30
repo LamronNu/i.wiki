@@ -8,8 +8,35 @@
 - Установить VirtualBox: https://www.virtualbox.org/wiki/Downloads
 - Если еще не сделали этого - выкачать с гитхаба исходники проекта https://github.com/e-government-ua/i
 и перейти в ветку test
-- в терминале выполнить `vagrant up`
+- находясь в корневой папке проекта в терминале выполнить `vagrant up`
 - Теперь у вас в VirtualBox запущена виртуалка, в которой поднят проект. Вы можете делать следующие прикольные вещи:
   - открыть админку проекта wf-dniprorada - в браузере зайти на http://192.168.10.10:8080/wf-dniprorada
   - зайти по ssh на виртуалку: `vagrant ssh`
-TBC
+
+# Что если...
+## В любой непонятной ситуации ...
+`vagrant destroy` и снова `vagrant up`. Таким образом можно начать с чистого листа
+## сделал, а wf-dniprorada все равно не работает
+Бывает, проект быстро меняется, и вы можете попасть на неудачный момент, когда что-то сломана. Нужно посмотреть логи Томкета и понять, что же именно произошло:
+
+    $ vagrant ssh
+    Welcome to Ubuntu 14.04.2 LTS (GNU/Linux 3.13.0-49-generic i686)
+    ...
+    vagrant@vagrant-ubuntu-trusty-32:~$ cd /opt/apache-tomcat-8.0.21/logs
+    vagrant@vagrant-ubuntu-trusty-32:/opt/apache-tomcat-8.0.21/logs$ less catalina.out 
+
+## Я вытянул свежий код и хочу чтоб он подхватился
+
+    $ vagrant provision
+
+## А можно ускорить предидущий пункт?
+Можно сделать инкрементальную сборку бекенда (mvn install) вместо полной пересборки (mvn clean install):
+
+    $ vagrant ssh
+    Welcome to Ubuntu 14.04.2 LTS (GNU/Linux 3.13.0-49-generic i686)
+    ...
+    vagrant@vagrant-ubuntu-trusty-32:~$ /project/scripts/update_wf_fast.sh 
+
+# Детали имплементации
+
+Далі буде
