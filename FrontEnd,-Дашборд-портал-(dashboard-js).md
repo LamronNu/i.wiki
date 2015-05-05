@@ -116,3 +116,5 @@ vironment-on-an-ubuntu-vps
         rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ USER_HOST:$DIST 
         SSH_COMMAND='pm2 stop dashboard-js; pm2 delete dashboard-js; cd '$DIST'; npm install; pm2 start process.json; pm2 info dashboard-js'
         ssh $USER_HOST $SSH_COMMAND
+
+Jenkins проекта: http://dniprorada.egov.dp.ua:9000/job/e-gov-alpha_portal-NodeJS/
