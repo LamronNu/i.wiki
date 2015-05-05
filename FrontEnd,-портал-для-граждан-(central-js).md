@@ -16,7 +16,7 @@
 
 `cd client`
 
-`bower update`
+`bower install`
 
 `npm install`
 
