@@ -11,13 +11,15 @@ https://youtu.be/OJWUnXOqgUY - Вторая часть (развертывани
 Или:
 - Установить Vagrant: http://docs.vagrantup.com/v2/installation/index.html Внимание пользователям Ubuntu - предпочтительнее скачать пакет именно с сайта, т.к. бывали случаи, когда в Ubuntu'овском репозитории была устаревшая версия, не могущая скачать образ с текущей версии Vagrant Cloud.
 - Установить VirtualBox: https://www.virtualbox.org/wiki/Downloads
-- Если еще не сделали этого - выкачать с гитхаба исходники проекта https://github.com/e-government-ua/i
+- Если еще не сделали этого - (установить git), (только для windows выполнить git config --global core.autocrlf input - эсли исходники уже выкачаны придется очистить директорию и выкачать снова) выкачать с гитхаба исходники проекта https://github.com/e-government-ua/i
 и перейти в ветку test
 - находясь в корневой папке проекта в терминале выполнить `vagrant up`
 - пойти попить кофе. Vagrant-у нужно много чего скачать и запустить. Ориентировочная продолжительность - 10 - 15 минут первый раз, 7..8 минут последующие (когда базовый образ Ubuntu уже скачан). Зависит от скорости интернета.
 - Теперь у вас в VirtualBox запущена виртуалка, в которой поднят проект. Вы можете делать следующие прикольные вещи:
-  - открыть админку проекта wf-dniprorada - в браузере зайти на http://192.168.10.10:8080/wf-dniprorada
-  - зайти по ssh на виртуалку: `vagrant ssh`
+  - открыть админку проекта wf-dniprorada - в браузере зайти на http://192.168.10.10:8080/wf-dniprorada (для удобства можно воспользоватся виртуальным хостом http://e-gov-ua.dev/wf-dniprorada/)
+  - открыть центральный портал - в браузере зайти на https://192.168.10.10:8443/ (http://e-gov-ua.dev/)
+  - открыть админку - в браузере зайти на http://192.168.10.10:9000/ (http://admin.e-gov-ua.dev/)
+  - зайти по ssh на виртуалку: `vagrant ssh` (windows через putty или аналог 192.168.10.10,  login: vagrant , pass: vagrant)
 
 # Что если...
 ## В любой непонятной ситуации ...
@@ -34,12 +36,24 @@ https://youtu.be/OJWUnXOqgUY - Вторая часть (развертывани
     vagrant@vagrant-ubuntu-trusty-32:~$ cd /opt/apache-tomcat-8.0.21/logs
     vagrant@vagrant-ubuntu-trusty-32:/opt/apache-tomcat-8.0.21/logs$ less catalina.out 
 
+## сделал, а central-js (центральный портал), dashboard-js (админка) все равно не работает. 
+
+    $ vagrant ssh
+    screen -r central-js или screen -r dashboard-js  откроется вывод grunt с вероятной ошибкой (detach screen ctrl+a+d) или 
+    cd /project/central-js
+    grunt --debug
+
+    для dashboard-js
+    cd /project/central-js
+    grunt serve --debug
+
 ## Я вытянул свежий код и хочу чтоб он подхватился
 
-    $ vagrant provision
+    $ vagrant up  
+    если выключено было через vagrant halt !!! запустит скрипты обновления (wf-dniprorada, central-js, dashboard-js не очень быстро но все обновится)
 
 ## А можно ускорить предидущий пункт?
-Как правило, можно сделать инкрементальную сборку бекенда (mvn install) вместо полной пересборки (mvn clean install):
+(обновит только wf-dniprorada) Как правило, можно сделать инкрементальную сборку бекенда (mvn install) вместо полной пересборки (mvn clean install):
 
     $ vagrant ssh
     Welcome to Ubuntu 14.04.2 LTS (GNU/Linux 3.13.0-49-generic i686)
@@ -47,15 +61,15 @@ https://youtu.be/OJWUnXOqgUY - Вторая часть (развертывани
     vagrant@vagrant-ubuntu-trusty-32:~$ /project/scripts/update_wf_fast.sh 
 ## Я хочу временно погасить виртуалку, но не хочу потом создавать ее с нуля
 
-    $ vagrant suspend
+    $ vagrant suspend  
+    Если работате с central-js, dashboard-js нужно выключать через vagrant halt , есть неприятный момент выхода из сна и проблема с работой апи после этого)
 
 Когда виртуалка снова понадобится:
 
     $ vagrant up
 
-Полная инициализация выполнятся не будет, поэтому виртуалка поднимется за 15-20 секунд.
+Полная инициализация выполнятся не будет, поэтому виртуалка поднимется за 15-20 секунд. (если выключали halt будет дольше)
 
 # Детали имплементации
 - Папка проекта расшарена между виртуалкой и основной машиной. В виртуалке она доступна в `/project`.
-- На данный момент из всех комконентов проекта в виртуальной среде сконфигурирован только `wf-dniprorada`. Планируется сконфигурировать `dashboard-js`.
 - В проекте https://github.com/e-government-ua/vagrant содержится альтернативная конфигурация системы. Более сложная, зато более универсальная.
