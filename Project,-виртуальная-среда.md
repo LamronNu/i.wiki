@@ -44,7 +44,7 @@ https://youtu.be/OJWUnXOqgUY - Вторая часть (развертывани
     grunt --debug
 
     для dashboard-js
-    cd /project/central-js
+    cd /project/dashboard-js
     grunt serve --debug
 
 ## Я вытянул свежий код и хочу чтоб он подхватился
