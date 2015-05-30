@@ -1,6 +1,7 @@
 Для прямой установки /i/central-js: 
-в Windows запустить /i/central-js/1_install.bat
-в Linux запустить /i/central-js/rebuild_and_restart.sh
+Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:
+- в Windows запустить /i/central-js/1_install.bat
+- в Linux запустить /i/central-js/rebuild_and_restart.sh
 
 
 # Зачем?
