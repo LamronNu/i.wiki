@@ -1,7 +1,8 @@
-Для прямой установки /i/central-js: 
+**Для прямой установки /i/central-js:**
 Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:<br>
-**в Windows**
-- запустить /i/central-js/1_install.bat
+
+**в Windows:**
+- запустить /i/central-js/0_install_build_start.bat (в дальгейшем достаточно будет закрывать окно и запускать /i/central-js/1_build_start.bat)
 - по завершению появится в конце что-то типа:
 Running "express:dev" (express) task
 Starting background Express server
@@ -9,7 +10,7 @@ Debugger listening on port 5858
 Express server listening on 8443
 Running "watch" task
 
-**в Linux**
+**в Linux:**
 - запустить /i/central-js/rebuild_and_restart.sh
 
 **После чего можно заходить(если в конфиге поставите другой порт, то и тут поменяйте):**
