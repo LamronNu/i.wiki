@@ -1,5 +1,5 @@
 Для прямой установки /i/central-js: 
-Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:</br>
+Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:<br>
 **в Windows**
 - запустить /i/central-js/1_install.bat
 - по завершению появится в конце что-то типа:
