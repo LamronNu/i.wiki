@@ -8,6 +8,7 @@
 
 
 **Общение:**
+* [Группа на Фейсбук](https://www.facebook.com/groups/458833010941504/)
 * [Форум - GoogleGroups](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!forum/e-gov-ukraine)
 * [Чат - Slack](https://e-government-ua.slack.com)
 
