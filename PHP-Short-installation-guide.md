@@ -1,10 +1,10 @@
 ##  Гайд по встановленню повноцінного локального веб-сервера для розробки на PHP на Ubuntu (Debian-like) системах 
 
-**Встановлюэмо веб сервер та Php**
+**Встановлюємо веб сервер та Php**
 
-У мене локально встановлені nginx + php-fpm різниця apache + php для локальної машини хібащо в налаштуванні віртуального хоста.  [Встановити](https://www.google.com.ua/search?client=ubuntu&channel=fs&q=ubuntu+install+nginx+php-fpm&ie=utf-8&oe=utf-8&gfe_rd=cr&ei=ALAuVd6uK6Kt8wfbs4HwBw) 
+У мене локально встановлені nginx + php-fpm різниця apache + php для локальної машини хіба що в налаштуванні віртуального хосту.  [Встановити](https://www.google.com.ua/search?client=ubuntu&channel=fs&q=ubuntu+install+nginx+php-fpm&ie=utf-8&oe=utf-8&gfe_rd=cr&ei=ALAuVd6uK6Kt8wfbs4HwBw) 
 
-**"Витягуемо" код з репозиторія** 
+**"Витягуємо" код з репозиторію** 
 
 mkdir -p ~/project/e-government-ua
 
