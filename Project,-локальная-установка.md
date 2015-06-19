@@ -2,6 +2,7 @@
 Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:<br>
 
 **в Windows:**
+- установить nodejs из сайта https://nodejs.org/download/
 - запустить /i/central-js/0_install_build_start.bat
 (дальше достаточно будет закрывать окно и запускать /i/central-js/1_build_start.bat)
 - по завершению появится в конце что-то типа:
