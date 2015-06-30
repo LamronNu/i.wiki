@@ -21,7 +21,7 @@ Next->URI->Next->**прописываем в формы данные**->Next->**
 
 Для проверки:
 ```cmd
-> cd ROJECT_HOME
+> cd PROJECT_HOME
 > git branch
 ```
 <a href="http://tinypic.com?ref=11se9ea" target="_blank"><img src="http://i58.tinypic.com/11se9ea.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
