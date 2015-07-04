@@ -16,7 +16,7 @@ Next->URI->Next->**прописываем в формы данные**->Next->**
 1. Ставим Java 7, Maven, Git;
 2. **VCS** > **Checkout from Version Control** > **GitHub** > Ввести пароль;
 3. Выбираете репозиторий https://github.com/e-government-ua/i.git > выбираете **Parent Directory** и название проекта > **Clone**. После клонирования вам предложат открыть проект, тыцаете **Yes**
-4. После открытия идея предложит импортнуть проект > **Enable Auto Import**
+4. Откройте проект > **Enable Auto Import**
 5. **VCS** > **Git** > **Branches** > origin/test > **Checkout as new local branch** > **OK**.
 
 Для проверки:
