@@ -1,4 +1,4 @@
-**Run wf-dniprorada with tomcat7-mav1. en-plugin**
+**Run wf-dniprorada with tomcat7-maven-plugin**
 
 1. Добавить в pom.xml plugin :
 
