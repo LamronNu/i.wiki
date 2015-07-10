@@ -1,4 +1,4 @@
-**Для прямой установки `/i/central-js`:**
+**Для прямой установки `/i/central-js`:** <br>
 Вначале скопировать `\i\central-js\server\config\local.env.sample.js` в `\i\central-js\server\config\local.env.js` (можно еще под себя поправить настройки портов в копии). И далее:<br>
 
 **в Windows:**
