@@ -1,7 +1,37 @@
-# Як розпочати роботу за допомогою Vagrant на Windows
+**Центральный портал для граждан `/i/central-js`**
 
-Клонуємо собі гілку test головного репозиторію [будь-яким зручним способом](https://github.com/e-government-ua/i/wiki/Project,-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B5%D0%BC), відкриваємо файл central-js\server\config.js та замінюємо там в 4-му рядку https на http для зручності, інакше доведеться генерувати локальні сертифікати. Цей файл комітити потім вже не треба :)
+* Клонировать ветку test, главного репозитория [любым удобным способом](https://github.com/e-government-ua/i/wiki/Project,-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B5%D0%BC)
+<br>
 
+* Скопировать `/i/central-js/server/config/local.env.sample.js` в `/i/central-js/server/config/local.env.js`<br>
+(можно, в копии, поправить себе настройки портов).<br>
+
+<br>
+
+**Для прямой установки:**<br>
+
+Далее:<br>
+**в Windows:**
+- установить nodejs с сайта [nodejs.org](https://nodejs.org/download/)
+- запустить `\i\central-js\_\_0_install_build_run.bat`
+- при следующих запусках `\i\central-js\_\_1_build_run.bat`
+- `\i\central-js\_\_build_run-debug.bat` для дебаг-режима
+<br>
+
+**в Linux:**
+- запустить `/i/central-js/_/_0_install_build_run.sh`
+- при следующих запусках `/i/central-js/_/_build_run.sh`
+- `/i/central-js/_/_build_run-debug.sh` для дебаг-режима
+<br>
+
+**После чего можно заходить:**
+[http://localhost:9000](http://localhost:9000)<br>
+(если в конфиге поставите другой порт, то и тут поменяйте)
+
+
+**Для автоматической установки через Vagrant:**<br>
+
+# на Windows
 Відкриваємо командний рядок **з правами адміністратора**, якщо відкрити з правами звичайного користувача, ми не зможемо ставити пакети NodeJS через особливості роботи із симлінками в Windows (черговий костиль).
 
 Переходимо в командному рядку в папку central-js і поїхали:
