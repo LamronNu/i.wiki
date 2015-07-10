@@ -3,8 +3,8 @@
 
 **в Windows:**
 - установить nodejs из сайта https://nodejs.org/download/
-- запустить /i/central-js/0_install_build_start.bat
-(дальше достаточно будет закрывать окно и запускать /i/central-js/1_build_start.bat)
+- запустить /i/central-js/_/0_install_build_run.bat
+(дальше достаточно будет закрывать окно и запускать /i/central-js/_/_1_build_run.bat)
 - по завершению появится в конце что-то типа:
 Running "express:dev" (express) task
 Starting background Express server
@@ -13,8 +13,8 @@ Express server listening on 8443
 Running "watch" task
 
 **в Linux:**
-- запустить /i/central-js/__build_start.sh
-(дальше можно будет использовать запустить /i/central-js/__build_restart.sh)
+- запустить /i/central-js/_/0_install_build_start.sh
+(дальше можно будет использовать запустить /i/central-js/_/_build_restart.sh)
 
 **После чего можно заходить(если в конфиге поставите другой порт, то и тут поменяйте):**
 [http://localhost:8443](http://localhost:8443)
