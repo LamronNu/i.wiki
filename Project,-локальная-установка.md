@@ -1,23 +1,17 @@
-**Для прямой установки /i/central-js:**
-Вначале скопировать /i/central-js/server/local_config_sample.js в /i/central-js/server/local_config.js (можно еще под себя поправить настройки портов в копии). И далее:<br>
+**Для прямой установки '/i/central-js':**
+Вначале скопировать '\i\central-js\server\config\local.env.sample.js' в '\i\central-js\server\config\local.env.js' (можно еще под себя поправить настройки портов в копии). И далее:<br>
 
 **в Windows:**
 - установить nodejs из сайта https://nodejs.org/download/
-- запустить /i/central-js/_/0_install_build_run.bat
-(дальше достаточно будет закрывать окно и запускать /i/central-js/_/_1_build_run.bat)
-- по завершению появится в конце что-то типа:
-Running "express:dev" (express) task
-Starting background Express server
-Debugger listening on port 5858
-Express server listening on 8443
-Running "watch" task
+- запустить '/i/central-js/_/0_install_build_run.bat'
+(при следующих запусках достаточно будет запускать '/i/central-js/_/_1_build_run.bat')
 
 **в Linux:**
-- запустить /i/central-js/_/0_install_build_start.sh
-(дальше можно будет использовать запустить /i/central-js/_/_build_restart.sh)
+- запустить '/i/central-js/_/0_install_build_start.sh'
+(при следующих запусках достаточно будет запускать '/i/central-js/_/_build_restart.sh')
 
 **После чего можно заходить(если в конфиге поставите другой порт, то и тут поменяйте):**
-[http://localhost:8443](http://localhost:8443)
+[http://localhost:9000](http://localhost:9000)
 
 
 **Через `виртуальную среду`:**
