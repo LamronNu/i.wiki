@@ -1,18 +1,21 @@
-**Для прямой установки `/i/central-js`:** <br>
-Вначале скопировать `\i\central-js\server\config\local.env.sample.js` в `\i\central-js\server\config\local.env.js` (можно еще под себя поправить настройки портов в копии). И далее:<br>
+**Для прямой установки `/i/central-js`:**<br>
+Копировать `\i\central-js\server\config\local.env.sample.js` в `\i\central-js\server\config\local.env.js`<br>
+(можно еще под себя поправить настройки портов в копии).<br>
 
+Далее:<br>
 **в Windows:**
 - установить nodejs с сайта [nodejs.org](https://nodejs.org/download/)
-- запустить `/i/central-js/_/0_install_build_run.bat`
-(при следующих запусках достаточно будет запускать `/i/central-js/_/_1_build_run.bat`)
-
+- запустить `/i/central-js/_/_0_install_build_run.bat`
+(при следующих запусках достаточно будет запускать `/i/central-js/_/_1_build_run.bat`<br>
+ или `/i/central-js/_/_build_run-debug.bat` для дебаг-режима)
 **в Linux:**
-- запустить `/i/central-js/_/0_install_build_start.sh`
-(при следующих запусках достаточно будет запускать `/i/central-js/_/_build_restart.sh`)
+- запустить `/i/central-js/_/_0_install_build_run.sh`
+(при следующих запусках достаточно будет запускать `/i/central-js/_/_build_run.sh`<br>
+ или `/i/central-js/_/_build_run-debug.sh` для дебаг-режима)
 
-**После чего можно заходить(если в конфиге поставите другой порт, то и тут поменяйте):**
-[http://localhost:9000](http://localhost:9000)
-
+**После чего можно заходить:**
+[http://localhost:9000](http://localhost:9000)<br>
+(если в конфиге поставите другой порт, то и тут поменяйте)
 
 **Через `виртуальную среду`:**
 # Зачем?
