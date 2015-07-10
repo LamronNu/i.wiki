@@ -1,13 +1,15 @@
 **Для прямой установки `/i/central-js`:**<br>
-Копировать `\i\central-js\server\config\local.env.sample.js` в `\i\central-js\server\config\local.env.js`<br>
-(можно еще под себя поправить настройки портов в копии).<br>
+Копировать `/i/central-js/server/config/local.env.sample.js` в `/i/central-js/server/config/local.env.js`<br>
+(можно, в копии, поправить себе настройки портов).<br>
 
 Далее:<br>
 **в Windows:**
 - установить nodejs с сайта [nodejs.org](https://nodejs.org/download/)
-- запустить `/i/central-js/_/_0_install_build_run.bat`
-(при следующих запусках достаточно будет запускать `/i/central-js/_/_1_build_run.bat`<br>
- или `/i/central-js/_/_build_run-debug.bat` для дебаг-режима)
+- запустить `\i\central-js\_\_0_install_build_run.bat`
+(при следующих запусках достаточно будет запускать `\i\central-js\_\_1_build_run.bat`<br>
+ или `\i\central-js\_\_build_run-debug.bat` для дебаг-режима)
+<br>
+
 **в Linux:**
 - запустить `/i/central-js/_/_0_install_build_run.sh`
 (при следующих запусках достаточно будет запускать `/i/central-js/_/_build_run.sh`<br>
