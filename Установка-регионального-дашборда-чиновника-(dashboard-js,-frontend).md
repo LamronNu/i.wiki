@@ -68,20 +68,11 @@ _создается папка dist_
  * npm install
  * bower install
     
-5.configurations in dev mode:
-- перейти в директорию cd dashboard-js/server/config
-- переименовать файл local.env.sample.js в local.env.js. Внимание! Не добавляйте local.env.js в git.
-
-
 
 7.По завершению перейти в директорию dashboard-js, ввести команду:
 grunt serve (ctrl+c to stop)
 
 9.Для дебага серверной части запускаем: grunt serve:debug, ждем когда в браузере откроется окно с остановленным выполнением кода на первой строке приложения
-
-
-6.(Только для работы с локальным сервером) Запустить tomcat или команду maven (mvn tomcat7:run)
-
 
 
 
