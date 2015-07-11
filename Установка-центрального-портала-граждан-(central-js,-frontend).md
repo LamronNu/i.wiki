@@ -21,7 +21,7 @@
 (проверить, установлен ли, запустив cmd и введя команду: 'git --version')
 - запустить `\i\central-js\_\_0_install_build_run.bat`
 - при следующих запусках `\i\central-js\_\_1_build_run.bat`
-- `\i\central-js\_\_build_run-debug.bat` для дебаг-режима
+- `\i\central-js\_\_build_run-debug.bat` для дебага серверной части
 <br>
 
 **в Linux:**
