@@ -22,6 +22,7 @@
 **в Windows:**
 - установить NodeJS (если его нет) с [nodejs.org](https://nodejs.org/download/)<br>
 (обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
+- установить Ruby (если его нет) с [rubyinstaller.org](https://rubyinstaller.org) / [sass-lang.com](http://sass-lang.com/install) (тоже запускать инсталляцию с правами администратора); после инсталляции проверить, что он установлен, командой ruby –v; если необходимо, прописать путь в переменной среды PATH (например: `set PATH="C:\Ruby200-x64\bin;%PATH%"`, только укажите ваш путь)
 - установить GIT (если его нет): [git-scm.com](http://git-scm.com/download/win)
 (проверить, установлен ли, можно запустив cmd и введя команду: 'git --version')
 - запустить `\i\central-js\_\_0_install_build_run.bat` (ctrl+c to stop)
