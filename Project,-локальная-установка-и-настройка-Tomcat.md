@@ -15,7 +15,7 @@
         </configuration>
         </plugin>
 
-2. Проект собираем командой tomcat7:run 
+2. Проект собираем командой mvn tomcat7:run 
 3. Переходим по урлу http://localhost:8080/wf-dniprorada/
 
 ***
