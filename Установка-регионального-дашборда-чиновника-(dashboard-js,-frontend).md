@@ -45,25 +45,19 @@
 
 
 **Как собрать проект - How to build project:**
-* cd dashboard-js
 * grunt build
-
 _создается папка dist_
-
-
 
 3.Далее вводим команды:
 * npm install -g yo bower grunt-cli gulp
 * npm install -g bower
 
 4.checkout and run the code:
-
-- Выкачиваем проект: git clone https://github.com/e-government-ua/i.git
-- переходим в директорию cd dashboard-js
 - (Если необходимо) устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
 - (Если необходимо) находим файл .bowerrc и добавляем две строки:
  * "proxy": "http://user_name:password@proxy.pbank.com.ua:8080",
  * "https-proxy": "http://user_name:password@proxy.pbank.com.ua:8080"
+
 - в этой же директории открываем cmd (ctrl+o) и вводим  команды:
  * npm install
  * bower install
