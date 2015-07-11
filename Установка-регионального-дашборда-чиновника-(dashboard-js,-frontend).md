@@ -21,15 +21,15 @@
 (обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
 - установить GIT, если его нет, по ссылке: http://git-scm.com/download/win
 (проверить, установлен ли, запустив cmd и введя команду: 'git --version')
-- запустить `\i\dashboard-js\_\_0_install_build_run.bat`
-- при следующих запусках `\i\dashboard-js\_\_1_build_run.bat`
-- `\i\dashboard-js\_\_build_run-debug.bat` для дебаг-режима
+- запустить `\i\dashboard-js\_\_0_install_build_run.bat` (ctrl+c to stop)
+- при следующих запусках `\i\dashboard-js\_\_1_build_run.bat` (ctrl+c to stop)
+- `\i\dashboard-js\_\_build_run-debug.bat` для дебага серверной части
 <br>
 
 **в Linux:**
-- запустить `/i/dashboard-js/_/_0_install_build_run.sh`
-- при следующих запусках `/i/dashboard-js/_/_build_run.sh`
-- `/i/dashboard-js/_/_build_run-debug.sh` для дебаг-режима
+- запустить `/i/dashboard-js/_/_0_install_build_run.sh` (ctrl+c to stop)
+- при следующих запусках `/i/dashboard-js/_/_build_run.sh` (ctrl+c to stop)
+- `/i/dashboard-js/_/_build_run-debug.sh` для дебага серверной части
 <br>
 
 **Теперь он запущен и доступен:**
@@ -41,39 +41,20 @@
 **
 
 
+# Дополнительные опции (если необходимо):
+
+- устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
+- находим файл. bowerrc и добавляем две строки:
+ * "proxy": "http://user_name:password@proxy.com:8080",
+ * "https-proxy": "http://user_name:password@proxy.com:8080"
 
 
-
-**Как собрать проект - How to build project:**
-* grunt build
-_создается папка dist_
-
-3.Далее вводим команды:
-* npm install -g yo bower grunt-cli gulp
-* npm install -g bower
-
-4.checkout and run the code:
-- (Если необходимо) устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
-- (Если необходимо) находим файл .bowerrc и добавляем две строки:
- * "proxy": "http://user_name:password@proxy.pbank.com.ua:8080",
- * "https-proxy": "http://user_name:password@proxy.pbank.com.ua:8080"
-
-- в этой же директории открываем cmd (ctrl+o) и вводим  команды:
- * npm install
- * bower install
-    
-
-7.По завершению перейти в директорию dashboard-js, ввести команду:
-grunt serve (ctrl+c to stop)
-
-9.Для дебага серверной части запускаем: grunt serve:debug, ждем когда в браузере откроется окно с остановленным выполнением кода на первой строке приложения
-
-
-
-
-* на web-сервере устанавливаем
+# на web-сервере устанавливаем
 
 https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps 
+
+* grunt build
+(создается папка dist)_
 
 * копируем папку dist на сервер и запускаем приложение с помощью pm2
 команды под линукс :
