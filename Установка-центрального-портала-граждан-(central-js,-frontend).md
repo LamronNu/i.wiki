@@ -15,10 +15,10 @@
 
 Собрать и запустить:<br>
 **в Windows:**
-- установить nodejs с сайта [nodejs.org](https://nodejs.org/download/)<br>
+- установить NodeJS (если его нет) с [nodejs.org](https://nodejs.org/download/)<br>
 (обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
-- установить GIT, если его нет, по ссылке: http://git-scm.com/download/win
-(проверить, установлен ли, запустив cmd и введя команду: 'git --version')
+- установить GIT (если его нет): [git-scm.com](http://git-scm.com/download/win)
+(проверить, установлен ли, можно запустив cmd и введя команду: 'git --version')
 - запустить `\i\central-js\_\_0_install_build_run.bat` (ctrl+c to stop)
 - при следующих запусках `\i\central-js\_\_1_build_run.bat` (ctrl+c to stop)
 - `\i\central-js\_\_build_run-debug.bat` для дебага серверной части
