@@ -19,15 +19,15 @@
 (обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
 - установить GIT, если его нет, по ссылке: http://git-scm.com/download/win
 (проверить, установлен ли, запустив cmd и введя команду: 'git --version')
-- запустить `\i\central-js\_\_0_install_build_run.bat`
-- при следующих запусках `\i\central-js\_\_1_build_run.bat`
+- запустить `\i\central-js\_\_0_install_build_run.bat` (ctrl+c to stop)
+- при следующих запусках `\i\central-js\_\_1_build_run.bat` (ctrl+c to stop)
 - `\i\central-js\_\_build_run-debug.bat` для дебага серверной части
 <br>
 
 **в Linux:**
-- запустить `/i/central-js/_/_0_install_build_run.sh`
-- при следующих запусках `/i/central-js/_/_build_run.sh`
-- `/i/central-js/_/_build_run-debug.sh` для дебаг-режима
+- запустить `/i/central-js/_/_0_install_build_run.sh` (ctrl+c to stop)
+- при следующих запусках `/i/central-js/_/_build_run.sh` (ctrl+c to stop)
+- `/i/central-js/_/_build_run-debug.sh` для дебага серверной части
 <br>
 
 **Теперь он запущен и доступен:**
