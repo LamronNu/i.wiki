@@ -54,21 +54,22 @@
  * "https-proxy": "http://user_name:password@proxy.com:8080"
 
 
-# на web-сервере устанавливаем
+# Установка проекта NodeJS (с компилированием) на web-сервере:
 
-https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps 
+* устанавливаем сам сервер NodeJS: [инструкция](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps) 
 
-* grunt build
-(создается папка dist)_
+* в корне проекта выполняем: `grunt build`
+(создается папка dist)
 
-* копируем папку dist на сервер и запускаем приложение с помощью pm2
-команды под линукс :
-   USER_HOST=[username]@[host-address] 
-   DATE=`date +%m.%d.%Y.%H-%M`
-   DIST='~/web/dashboard-js-'$DATE 
-   rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ $USER_HOST:$DIST
-   SSH_COMMAND='pm2 stop dashboard-js; pm2 delete dashboard-js; cd '$DIST'; npm install; pm2 start process.json; pm2 info dashboard-js'
-   ssh $USER_HOST $SSH_COMMAND
+* копируем папку dist на сервер и запускаем приложение с помощью pm2 (команды под линукс).
+<br>Пример:<br>
+   sProject='dashboard-js'
+   sHost=[username]@[host-address] 
+   sDate=`date +%m.%d.%Y.%H-%M`
+   sPathDist='~/web/'$sProject'-'$sDate
+   rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ $sHost:$sPathDist
+   sCommandSSH='pm2 stop '$sProject'; pm2 delete '$sProject'; cd '$sPathDist'; npm install; pm2 start process.json; pm2 info '$sProject
+   ssh $sHost $sCommandSSH
+<br>(также останавливать и запускать сервер можно скриптами в проекте: `/_/_server_stop.sh` и `/_/_server_start.sh`)
 
-vironment-on-an-ubuntu-vps
-(команды https://github.com/Unitech/PM2/blob/master/ADVANCED_README.md )
+* команды PM2: [Evironment-on-an-ubuntu-vps](https://github.com/Unitech/PM2/blob/master/ADVANCED_README.md)
