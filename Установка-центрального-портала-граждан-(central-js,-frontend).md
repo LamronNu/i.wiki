@@ -34,7 +34,7 @@
 <br>
 
 **в Linux:**
-- запустить `/i/central-js/_/_0_install_build_run.sh` (ctrl+c to stop)
+- **запустить `/i/central-js/_/_0_install_build_run.sh` (ctrl+c to stop)**
 - при следующих запусках `/i/central-js/_/_1_build_run.sh` (ctrl+c to stop)
 - `/i/central-js/_/_1_build_run-debug.sh` для дебага серверной части
 <br>
