@@ -15,30 +15,30 @@
   * ACTIVITI_PORT: 9091
 <br>
 Или, можно поправить настройки портов своего Node-сервера, например:
-  * DOMAIN: 'http://localhost:9001',
   * SERVER_PROTOCOL: 'http',
   * SERVER_PORT: '9001',
 <br>
 
 Собрать и запустить:<br>
 **в Windows:**
-- установить NodeJS (если его нет) с [nodejs.org](https://nodejs.org/download/)<br>
-(обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
-- установить GIT (если его нет): [git-scm.com](http://git-scm.com/download/win)
-(проверить, установлен ли, можно запустив cmd и введя команду: 'git --version')
-- запустить `\i\dashboard-js\_\_0_install_build_run.bat` (ctrl+c to stop)
+- установить NodeJS (если его нет) с: [nodejs.org](https://nodejs.org/download/)
+<br>(обязательно запускать инсталляцию **с правами администратора**, иначе не будут ставиться пакеты NodeJS, из-за особенностей работы с симлинками в Windows)
+<br>-Проверка его установленности: запуск cmd и ввод команды `node --version`;
+- установить GIT (если его нет) с: [git-scm.com](http://git-scm.com/download/win)
+<br>-Проверка его установленности: запуск cmd и ввод команды `git --version`;
+- **запустить `\i\dashboard-js\_\_0_install_build_run.bat` (ctrl+c to stop)**
 - при следующих запусках `\i\dashboard-js\_\_1_build_run.bat` (ctrl+c to stop)
 - `\i\dashboard-js\_\_build_run-debug.bat` для дебага серверной части
 <br>
 
 **в Linux:**
-- запустить `/i/dashboard-js/_/_0_install_build_run.sh` (ctrl+c to stop)
+- **запустить `/i/dashboard-js/_/_0_install_build_run.sh` (ctrl+c to stop)**
 - при следующих запусках `/i/dashboard-js/_/_build_run.sh` (ctrl+c to stop)
 - `/i/dashboard-js/_/_build_run-debug.sh` для дебага серверной части
 <br>
 
 **Теперь он запущен и доступен:**
-[http://localhost:9000](http://localhost:9000)<br>
+[http://localhost:9001](http://localhost:9001)<br>
 (если в конфиге поставите другой порт, то и тут поменяйте)
 
 **ВАЖНО: Если проект собрался не корректно, и с портала исчезли стили, нужно поставить Unix-стиль окончания строк, т.е. выполнить в консоли: `git config --global core.autocrlf input` и переклонировать ветку.
