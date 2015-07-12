@@ -46,30 +46,5 @@
 **
 
 
-# Дополнительные опции (если необходимо):
-
-- устанавливаем bower proxy (ссылка для подробного описания http://bower.io/docs/config/#proxy):
-- находим файл. bowerrc и добавляем две строки:
- * "proxy": "http://user_name:password@proxy.com:8080",
- * "https-proxy": "http://user_name:password@proxy.com:8080"
-
-
-# Установка проекта NodeJS (с компилированием) на web-сервере:
-
-* устанавливаем сам сервер NodeJS: [инструкция](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps) 
-
-* в корне проекта выполняем: `grunt build`
-(создается папка dist)
-
-* копируем папку dist на сервер и запускаем приложение с помощью pm2 (команды под линукс).
-<br>Пример:<br>
-   sProject='dashboard-js'
-   sHost=[username]@[host-address] 
-   sDate=`date +%m.%d.%Y.%H-%M`
-   sPathDist='~/web/'$sProject'-'$sDate
-   rsync -avz -e "ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null" --progress dist/ $sHost:$sPathDist
-   sCommandSSH='pm2 stop '$sProject'; pm2 delete '$sProject'; cd '$sPathDist'; npm install; pm2 start process.json; pm2 info '$sProject
-   ssh $sHost $sCommandSSH
-<br>(также останавливать и запускать сервер можно скриптами в проекте: `/_/_server_stop.sh` и `/_/_server_start.sh`)
-
-* команды PM2: [Evironment-on-an-ubuntu-vps](https://github.com/Unitech/PM2/blob/master/ADVANCED_README.md)
+# Дополнительные возможности по NodeJS и проектам на нем (если необходимо): 
+[описание](https://github.com/e-government-ua/i/wiki/%D0%9A%D0%BE%D1%80%D0%B8%D1%81%D0%BD%D1%96-%D0%BF%D0%BE%D1%81%D0%B8%D0%BB%D0%B0%D0%BD%D0%BD%D1%8F-%D1%82%D0%B0-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D1%96%D1%8F#NodeJS-and-Projects)
