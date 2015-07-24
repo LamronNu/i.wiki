@@ -1,22 +1,23 @@
-**Run wf-dniprorada with tomcat7-maven-plugin**
+**Запуск wf-central и/или wf-region на tomcat7**
 
-1. Добавить в pom.xml plugin :
+1. Убедиться, что в блоке pom.xml, в plugin (проекте wf-central и wf-region) проставлены неконфликтные порты для локального запуска:
 
-	    <plugin>
-        <groupId>org.apache.tomcat.maven</groupId>
-        <artifactId>tomcat7-maven-plugin</artifactId>
-        <configuration>
-        <port>8080</port>
-        <path>/wf-dniprorada</path>
+<plugin>
+    <groupId>org.apache.tomcat.maven</groupId>
+    <artifactId>tomcat7-maven-plugin</artifactId>
+    <configuration>
+        <port>8081</port> <!-- и 8080 для wf-central -->
+        <path>/wf-region</path>
         <systemProperties>
-        <com.sun.management.jmxremote.port>4000</com.sun.management.jmxremote.port>
-        <spring.profiles.active>test</spring.profiles.active>
+            <com.sun.management.jmxremote.port>4000</com.sun.management.jmxremote.port>
+            <spring.profiles.active>local</spring.profiles.active>
         </systemProperties>
-        </configuration>
-        </plugin>
+    </configuration>
+</plugin>
 
 2. Проект собираем командой mvn tomcat7:run 
-3. Переходим по урлу http://localhost:8080/wf-dniprorada/
+
+3. Переходим по урлу http://localhost:8081/wf-region/
 
 ***
 
