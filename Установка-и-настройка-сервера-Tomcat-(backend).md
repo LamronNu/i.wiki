@@ -25,33 +25,33 @@
 
 ###Способ 2. Запуск wf-central и/или wf-region на автономном (standalone) Томкате
 
-**1. Скачать Томкат https://tomcat.apache.org/download-80.cgi**
+1. Скачать Томкат https://tomcat.apache.org/download-80.cgi
 
-**2. Собрать war-файлы**
+2. Собрать war-файлы
 
-2.1. Выполнить команду _mvn clean install_
+    2.1. Выполнить команду _mvn clean install_
+    
+    2.2. Появятся файлы **wf-region/target/wf-region.war** и **wf-central/target/wf-central.war**
 
-2.2. Появятся файлы **wf-region/target/wf-region.war** и **wf-central/target/wf-central.war**
+3. Настроить Томкат в Еклипсе
 
-**3. Настроить Томкат в Еклипсе**
-
-3.1. Создадим проект в eclipse для более удобной работы с сервером Tomcat:
- - **File->new-> Other->Server->Server**
- - выбираем **Apache ->** свою версию **tomcat->** указываем директорию установленного локально **tomcat и jre-> Finish**
-
-3.2. Настройки:
- - **Window-ShowView-Server-Server**
- - Правой кнопкой - **Properties - Generel-SwitchLocation-Apply-ok**
- - Двойной щелчок по серверу и в открывшемся окне выберем:
-    - Use Tomcat Installation
-    - Deploy path - путь к папке webapp
- - в разделе **Server Options** отмечаем три первых галочки
- - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="local"**
-
-3.3. Запуск Tomcata:
- - Правой кнопкой - Start
- - Переходим по ссылке http://localhost:8080/manager/html и деплоим варник проекта (см. ниже "Tomcat Web Application Manager").
-
+    3.1. Создадим проект в eclipse для более удобной работы с сервером Tomcat:
+     - **File->new-> Other->Server->Server**
+     - выбираем **Apache ->** свою версию **tomcat->** указываем директорию установленного локально **tomcat и jre-> Finish**
+    
+    3.2. Настройки:
+     - **Window-ShowView-Server-Server**
+     - Правой кнопкой - **Properties - Generel-SwitchLocation-Apply-ok**
+     - Двойной щелчок по серверу и в открывшемся окне выберем:
+        - Use Tomcat Installation
+        - Deploy path - путь к папке webapp
+     - в разделе **Server Options** отмечаем три первых галочки
+     - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="local"**
+    
+    3.3. Запуск Tomcata:
+     - Правой кнопкой - Start
+     - Переходим по ссылке http://localhost:8080/manager/html и деплоим варник проекта (см. ниже "Tomcat Web Application Manager").
+    
 Для того чтобы заново варник после изменений каких то задеплоить, тушитиь сервер не обязательно, просто в manager нажимаем Undeploy и заново Deploy
 
 ***
