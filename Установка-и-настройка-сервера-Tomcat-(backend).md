@@ -1,4 +1,4 @@
-**Запуск wf-central и/или wf-region с помощью Maven**
+**Запуск wf-central и/или wf-region на встроенном Томкате с помощью Maven**
 
 1. Убедиться, что в блоках plugin у _wf-central/pom.xml_ i _wf-region/pom.xml_ проставлены неконфликтные порты для локального запуска:
 
@@ -23,7 +23,7 @@
 
 ***
 
-**Configuring Tomcat With Eclipse**
+**Настройка Томката в Еклипсе**
 
 1. Создадим проект в eclipse для более удобной работы с сервером Tomcat:
  - **File->new-> Other->Server->Server**
@@ -47,16 +47,6 @@
 ***
 
 **Tomcat Web Application Manager**
-
-**Вариант № 1:**
-
-Использовать maven и встроенный tomcat,а именно команду:
-
-http://tomcat.apache.org/maven-plugin-2.0/tomcat7-maven-plugin/plugin-info.html
-
-команда tomcat7:run
-
-**Вариант № 2:**
 
 Для быстрого старта wf-dniprorada можно использовать Tomcat Web Application Manager:
 
