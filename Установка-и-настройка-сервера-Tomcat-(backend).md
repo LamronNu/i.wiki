@@ -27,7 +27,7 @@
 
 1. Скачать Томкат https://tomcat.apache.org/download-80.cgi
 
-2. Собрать war-файлы
+2. Собрать варники
 
     2.1. Выполнить команду _mvn clean install_
     
