@@ -41,12 +41,12 @@
 
 3.2. Настройки:
  - **Window-ShowView-Server-Server**
- - Правой кнопкой - **Properties - Generel-SwitchLocation-Applay-ok**
+ - Правой кнопкой - **Properties - Generel-SwitchLocation-Apply-ok**
  - Двойной щелчок по серверу и в открывшемся окне выберем:
     - Use Tomcat Installation
     - Deploy path - путь к папке webapp
  - в разделе **Server Options** отмечаем три первых галочки
- - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="test"**
+ - open launch configuration -> Arguments-> Vm arguments-> доставляем системную переменную -**Dspring.profiles.active="local"**
 
 3.3. Запуск Tomcata:
  - Правой кнопкой - Start
