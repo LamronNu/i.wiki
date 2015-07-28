@@ -17,7 +17,7 @@
 </plugin>
 ```
 
-2. Проект собираем командой mvn tomcat7:run 
+2. Проект собираем командой _mvn tomcat7:run_
 
 3. Переходим по урлу http://localhost:8081/wf-region/
 
@@ -29,7 +29,7 @@
 
 **2. Собрать war-файлы**
 
-2.1. Выполнить команду mvn clean install
+2.1. Выполнить команду _mvn clean install_
 
 2.2. Появятся файлы **wf-region/target/wf-region.war** и **wf-central/target/wf-central.war**
 
