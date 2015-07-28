@@ -77,3 +77,11 @@ http://localhost:8080/manager/html/
 http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
 
 **P.S.**  в версии apache-tomcat-7.0.59-windows-x64 уже встроенный manager
+
+## Настройка работы локального wf-central с локальным wf-region
+
+По умолчанию, wf-central работает с тестовым хостом https://test.region.igov.org.ua/, поэтому даже с локальным Томкатом, будут испольняться сервисы https://test.region.igov.org.ua/wf-region/, а не http://localhost:8081/wf-region/ . Для того, чтобы настроить связку локального wf-central и локального wf-region, необходимо:
+
+* Заменить у файле _wf-central/src/main/resources/data/ServiceData.csv_ все вхождения https://test.region.igov.org.ua/wf-region/ на http://localhost:8081/wf-region/
+* Добавить этот файл в локальный игор-лист (right click -> Team -> Advanced -> Assume Unchanged) - файл не должен быть залит в репозиторий.
+* пересобрать варники и передеплоить их.
