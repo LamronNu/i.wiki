@@ -31,7 +31,7 @@
 
 2.1. Выполнить команду mvn clean install
 
-2.2. Появятся файлы wf-region/target/wf-region.war и wf-central/target/wf-central.war
+2.2. Появятся файлы **wf-region/target/wf-region.war** и **wf-central/target/wf-central.war**
 
 **3. Настроить Томкат в Еклипсе**
 
