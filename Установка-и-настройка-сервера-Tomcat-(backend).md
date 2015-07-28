@@ -2,7 +2,7 @@
 
 1. Убедиться, что в блоках plugin у _wf-central/pom.xml_ i _wf-region/pom.xml_ проставлены неконфликтные порты для локального запуска:
 
-```
+    ```
 <plugin>
     <groupId>org.apache.tomcat.maven</groupId>
     <artifactId>tomcat7-maven-plugin</artifactId>
@@ -15,7 +15,7 @@
         </systemProperties>
     </configuration>
 </plugin>
-```
+    ```
 
 2. Проект собираем командой _mvn tomcat7:run_
 
