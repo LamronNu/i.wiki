@@ -85,3 +85,10 @@ http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
 * Заменить у файле _wf-central/src/main/resources/data/ServiceData.csv_ все вхождения https://test.region.igov.org.ua/wf-region/ на http://localhost:8081/wf-region/
 * Добавить этот файл в локальный игнор-лист (right click -> Team -> Advanced -> Assume Unchanged) - файл не должен быть залит в репозиторий.
 * пересобрать варники и передеплоить их.
+
+## Проверка работоспособности webapp-ов
+
+Для проверки можно выполнить любой из сервисов, описанных у [iGov.ua APIs](https://github.com/e-government-ua/i/blob/test/docs/specification.md) . Например:
+
+* http://localhost:8080/wf-central/service/services/getServicesAndPlacesTables
+* http://localhost:8081/wf-region/service/rest/process-definitions
