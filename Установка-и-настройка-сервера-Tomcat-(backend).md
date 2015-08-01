@@ -91,4 +91,4 @@ http://tomcat.apache.org/tomcat-7.0-doc/manager-howto.html
 Для проверки можно выполнить любой из сервисов, описанных у [iGov.ua APIs](https://github.com/e-government-ua/i/blob/test/docs/specification.md) . Например:
 
 * http://localhost:8080/wf-central/service/services/getServicesAndPlacesTables
-* http://localhost:8081/wf-region/service/rest/process-definitions (?? TODO: recheck ??)
+* http://localhost:8081/wf-region/service/rest/process-definitions
