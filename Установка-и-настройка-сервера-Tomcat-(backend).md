@@ -21,6 +21,8 @@
 
 3. Переходим по урлу http://localhost:8081/wf-region/
 
+**TODO: wf-region сейчас не деплоиться этим способом (см. https://github.com/e-government-ua/i/issues/621)**
+
 ***
 
 ###Способ 2. Запуск wf-central и/или wf-region на автономном (standalone) Томкате
