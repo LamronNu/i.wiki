@@ -17,11 +17,9 @@
 </plugin>
     ```
 
-2. Проект собираем командой _mvn tomcat7:run_
+2. Проект собираем командой _mvn tomcat7:run-war_
 
 3. Переходим по урлу http://localhost:8081/wf-region/
-
-**WARNING: wf-region сейчас не деплоиться этим способом (см. https://github.com/e-government-ua/i/issues/621)**
 
 ***
 
