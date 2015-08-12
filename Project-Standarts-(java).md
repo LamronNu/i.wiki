@@ -46,7 +46,10 @@ public class ActivitiRestTestController {
     }
 }
 ```	
-todo detailed description of controller
+todo:
+- detailed description of controller
+- description of exceptions
+- description 2-3 variants
 
 spring-context.xml:
 
@@ -55,8 +58,11 @@ spring-context.xml:
         <property name="sessionFactory" ref="sessionFactory"/>
     </bean>
 ```
+todo:
+- where placed
 
-DAO
+#DAO
+
 interface:
 
 ```java	
@@ -76,7 +82,9 @@ implementation:
 	}
 ```
 	
-todo description + description for "basic" dao (after refactoring)
+todo:
+- description 
+- description for "basic" dao (after refactoring)
  
 Entity:
 	
@@ -95,3 +103,5 @@ public class EscalationRule extends Entity {
 	
 }
 ```
+todo:
+-liquibase
