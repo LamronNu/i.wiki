@@ -1,6 +1,7 @@
 Welcome to the i wiki!
 
-Стандарты создания контроллера с сервисами в нем
+###Стандарты создания контроллера с сервисами в нем
+####Controller
 ```java
 @Controller
 @RequestMapping(value = "/test")
@@ -51,7 +52,7 @@ todo:
 - description of exceptions
 - description 2-3 variants
 
-spring-context.xml:
+####spring-context.xml:
 
 ```xml	
     <bean id="testEntityDao" class="package-path.TestEntityDaoImpl">
@@ -61,7 +62,7 @@ spring-context.xml:
 todo:
 - where placed
 
-#DAO
+####DAO
 
 interface:
 
@@ -86,7 +87,7 @@ todo:
 - description 
 - description for "basic" dao (after refactoring)
  
-Entity:
+####Entity:
 	
 ```java	
 @javax.persistence.Entity
